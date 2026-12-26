@@ -4,7 +4,7 @@
 
 Rivermark is a local-first patch review desk. Paste a git diff, drop a GitHub `.diff` or `.patch` file, and it ranks changed files, flags deterministic risk signals, and writes a review brief. The patch never leaves the browser.
 
-[Report a bug](https://github.com/rrvmatchess/rivermark/issues) · [Roadmap](ROADMAP.md)
+[Live app](https://rivermark-pi.vercel.app) · [Report a bug](https://github.com/rrvmatchess/rivermark/issues) · [Roadmap](ROADMAP.md)
 
 ## Why this exists
 
