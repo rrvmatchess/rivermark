@@ -4,6 +4,8 @@
 
 Rivermark is a local-first patch review desk. Paste a git diff, drop a GitHub `.diff` or `.patch` file, and it ranks changed files, flags deterministic risk signals, and writes a review brief. The patch never leaves the browser.
 
+[![CI](https://github.com/rrvmatchess/rivermark/actions/workflows/ci.yml/badge.svg)](https://github.com/rrvmatchess/rivermark/actions/workflows/ci.yml)
+
 [Live app](https://rivermark-pi.vercel.app) · [Report a bug](https://github.com/rrvmatchess/rivermark/issues) · [Roadmap](ROADMAP.md)
 
 ## Why this exists
@@ -52,7 +54,7 @@ You can also start from one of the built-in samples.
 | --- | --- |
 | `npm run dev` | Start the local app |
 | `npm run lint` | Run ESLint |
-| `npm run typecheck` | Run the TypeScript compiler |
+| `npm run typecheck` | Generate Next.js route types and run the TypeScript compiler |
 | `npm test` | Run unit tests |
 | `npm run test:e2e` | Run Playwright browser tests |
 | `npm run build` | Create a production build |
