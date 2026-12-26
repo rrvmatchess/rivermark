@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #e7ebf1;
+  --paper-raised: #f4f6f9;
+  --ink: #1a1f2b;
+  --ink-soft: #4b5568;
+  --rule: #c5cdd8;
+  --accent: #1f4e89;
+  --accent-ink: #f4f7fb;
+  --add: #1f6b45;
+  --add-bg: #dceee4;
+  --del: #9b2c2c;
+  --del-bg: #f6e0e0;
+  --critical: #9b2c2c;
+  --high: #9a4d12;
+  --medium: #1f4e89;
+  --focus: #1f4e89;
+  --shadow: 0 18px 40px rgba(26, 31, 43, 0.08);
+}
+
+.dark {
+  --paper: #10141c;
+  --paper-raised: #171d28;
+  --ink: #e7ebf2;
+  --ink-soft: #a8b2c3;
+  --rule: #2c3546;
+  --accent: #8fb4e3;
+  --accent-ink: #10141c;
+  --add: #8fd4ad;
+  --add-bg: #173226;
+  --del: #f0a0a0;
+  --del-bg: #3a1d1d;
+  --critical: #f0a0a0;
+  --high: #f0c08a;
+  --medium: #8fb4e3;
+  --focus: #8fb4e3;
+  --shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-raised: var(--paper-raised);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-rule: var(--rule);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-add: var(--add);
+  --color-add-bg: var(--add-bg);
+  --color-del: var(--del);
+  --color-del-bg: var(--del-bg);
+  --font-sans: var(--font-source-sans);
+  --font-serif: var(--font-newsreader);
+  --font-mono: var(--font-plex-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-source-sans), "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+button,
+textarea,
+input {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
